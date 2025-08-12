@@ -1,0 +1,100 @@
+<svg viewBox="0 0 500 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#153BFF"/>
+      <stop offset="100%" stop-color="#2D7BFF"/>
+    </linearGradient>
+    <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B4A"/>
+      <stop offset="100%" stop-color="#FF2E88"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00BFFF"/>
+      <stop offset="50%" stop-color="#6F7BFF"/>
+      <stop offset="100%" stop-color="#FF2E88"/>
+    </linearGradient>
+    <radialGradient id="backgroundGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00BFFF" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FF2E88" stop-opacity="0.1"/>
+    </radialGradient>
+    
+    <!-- Filters -->
+    <filter id="heartGlow">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="bodyGlow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background Elements -->
+  <ellipse cx="400" cy="100" rx="120" ry="80" fill="url(#backgroundGlow)" opacity="0.4"/>
+  <ellipse cx="100" cy="500" rx="80" ry="60" fill="url(#backgroundGlow)" opacity="0.3"/>
+  
+  <!-- Diagonal Pulse Waves -->
+  <path d="M-50 200 Q50 150 150 200 T350 200" stroke="url(#pulseGrad)" stroke-width="2" fill="none" opacity="0.2"/>
+  <path d="M-30 400 Q70 350 170 400 T370 400" stroke="url(#pulseGrad)" stroke-width="1.5" fill="none" opacity="0.15"/>
+  
+  <!-- Floating Elements -->
+  <circle cx="80" cy="80" r="15" fill="url(#pulseGrad)" opacity="0.2" filter="url(#shadow)"/>
+  <circle cx="420" cy="180" r="8" fill="url(#pulseGrad)" opacity="0.3"/>
+  <circle cx="60" cy="320" r="12" fill="url(#pulseGrad)" opacity="0.25"/>
+  
+  <!-- Abstract Triangles -->
+  <polygon points="380,60 400,40 420,60" fill="url(#pulseGrad)" opacity="0.2"/>
+  <polygon points="120,480 140,460 160,480" fill="url(#pulseGrad)" opacity="0.15"/>
+  
+  <!-- Miniature Pulse Line -->
+  <path d="M220 240 Q240 230 260 240 T300 240" stroke="url(#pulseGrad)" stroke-width="1" fill="none" opacity="0.4"/>
+  
+  <!-- Body with Enhanced Shadows -->
+  <path d="M60 210 Q30 320 100 420 Q150 500 260 500 Q360 500 380 410 Q400 330 380 260 Q360 200 300 180 Q220 150 160 170 Q90 190 60 210 Z" fill="url(#bodyGrad)" filter="url(#shadow)"/>
+  
+  <!-- Enhanced Face with Better Expression -->
+  <circle cx="280" cy="130" r="60" fill="#2D7BFF" filter="url(#shadow)"/>
+  
+  <!-- Eyes with more depth -->
+  <circle cx="265" cy="120" r="8" fill="#0B0E14"/>
+  <circle cx="295" cy="120" r="8" fill="#0B0E14"/>
+  <circle cx="267" cy="118" r="3" fill="white"/>
+  <circle cx="297" cy="118" r="3" fill="white"/>
+  
+  <!-- Enhanced Smile -->
+  <path d="M260 145 Q280 165 300 145" stroke="#0B0E14" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M265 150 Q280 160 295 150" stroke="#0B0E14" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+  
+  <!-- Enhanced Arms with Shadows -->
+  <path d="M130 270 Q100 290 110 340 Q120 400 180 420" fill="none" stroke="#0B0E14" stroke-width="8" stroke-linecap="round" filter="url(#shadow)"/>
+  <path d="M350 320 Q340 380 290 410" fill="none" stroke="#0B0E14" stroke-width="8" stroke-linecap="round" filter="url(#shadow)"/>
+  
+  <!-- Enhanced Heart with Body Glow -->
+  <g filter="url(#heartGlow)">
+    <path d="M240 260 C 240 230, 200 230, 200 260 C 200 290, 240 300, 240 320 C 240 300, 280 290, 280 260 C 280 230, 240 230, 240 260 Z" fill="url(#heartGrad)"/>
+  </g>
+  
+  <!-- Heart Glow Extension into Body -->
+  <ellipse cx="240" cy="280" rx="25" ry="15" fill="url(#heartGrad)" opacity="0.3" filter="url(#bodyGlow)"/>
+  
+  <!-- Blue/Purple Glow Ring -->
+  <circle cx="240" cy="260" r="35" fill="none" stroke="#6F7BFF" stroke-width="2" opacity="0.4" filter="url(#bodyGlow)"/>
+  
+  <!-- Additional Floating Elements -->
+  <circle cx="350" cy="350" r="6" fill="url(#pulseGrad)" opacity="0.4"/>
+  <circle cx="150" cy="450" r="10" fill="url(#pulseGrad)" opacity="0.3"/>
+  
+  <!-- Energy Waves -->
+  <path d="M200 180 Q220 170 240 180 T280 180" stroke="url(#pulseGrad)" stroke-width="1" fill="none" opacity="0.3"/>
+  <path d="M180 200 Q200 190 220 200 T260 200" stroke="url(#pulseGrad)" stroke-width="0.8" fill="none" opacity="0.25"/>
+</svg>

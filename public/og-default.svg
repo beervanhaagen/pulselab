@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#0D1426"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <g transform="translate(120, 200)">
+    <text x="0" y="0" font-family="Inter, Arial, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#F7F9FC">Pulse Labs</text>
+    <text x="0" y="60" font-family="Inter, Arial, Helvetica, sans-serif" font-size="28" fill="#CDE7F6">CX-gedreven design- en technologiestudio</text>
+  </g>
+  <g transform="translate(100, 420)" opacity="0.9">
+    <path d="M0,40 L200,40 260,10 300,70 340,25 380,55 420,40 1100,40" fill="none" stroke="#0EA5E9" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <rect x="1000" y="500" width="80" height="4" rx="2" fill="#0EA5E9"/>
+</svg>
+
+
